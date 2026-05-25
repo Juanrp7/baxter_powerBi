@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Office temp files
+~$*.xlsx
+~$*.xls
+~$*.xlsm

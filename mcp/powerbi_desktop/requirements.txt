@@ -1,0 +1,3 @@
+fastmcp>=2.0.0
+pyadomd>=0.1.1
+psutil>=5.9.0
